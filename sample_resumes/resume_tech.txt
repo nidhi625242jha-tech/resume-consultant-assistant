@@ -1,0 +1,17 @@
+Asha Verma (fictional sample)
+asha.verma@example.com
+
+SUMMARY
+Software developer with experience in web applications.
+
+EXPERIENCE
+Software Developer, Nimbus Labs (2023 - present)
+- Responsible for managing a team
+- Worked on the website to make it faster
+- Fixed bugs and helped with testing
+
+SKILLS
+Python, JavaScript, SQL, Git
+
+EDUCATION
+B.Tech, Computer Science, 2023
